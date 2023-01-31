@@ -1,4 +1,4 @@
-BetterCF can be initialised in one of three modes. You specify your mode during the `bettercf init` CLI call by adding `--mode STANDARD/GOVERANCE/COMPLIANCE`. By default, `STANDARD` mode is used.
+BetterCF can be initialised in one of three modes. You specify your mode during the `bettercf init` CLI call by adding `--mode standard/governance/compliance`. By default, `standard` mode is used.
 
 # Standard Mode
 Little to no protection for your templates. You are to own your own security, via IAM policies.
