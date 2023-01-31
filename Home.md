@@ -23,7 +23,7 @@ BetterCF works in a similar way:
 
 ## Key Concepts
 
-* Template: A CloudFormation template file containing CloudFormation configuration.
-* Stack: A CloudFormation stack, which will depend on a template, and is defined by a stack configuration file.
-* Stack Configuration File: A configuration file (the last one I promise), that contains the definition of your stack. [See the configuration anatomy here](TODO)
-* DFM (Data-File-Merge) (Only relevant to the optional 'build' stage): A rule-based, config-driven mechanism for merging or splitting the contents of data file (JSON/YAML). We use this in the optional build stage.
+* **Template**: A CloudFormation template file containing CloudFormation configuration.
+* **Stack**: A CloudFormation stack, which will depend on a template, and is defined by a stack configuration file.
+* **Stack Configuration File**: A configuration file (the last one I promise), that contains the definition of your stack. [See the configuration anatomy here](TODO)
+* **DFM (Data-File-Merge)** (Only relevant to the optional 'build' stage): A rule-based, config-driven mechanism for merging or splitting the contents of data file (JSON/YAML). We use this in the optional build stage.
