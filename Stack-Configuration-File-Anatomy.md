@@ -1,5 +1,3 @@
-# Configuration File Anatomy
-
 Below is an example BetterCF stack configuration file.
 ```json
 {
